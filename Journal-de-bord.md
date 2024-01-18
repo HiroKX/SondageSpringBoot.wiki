@@ -72,7 +72,7 @@ Nous avons alors créer une GitHub Actions de CD permettant de faire un déploie
 Cette Actions se connecte donc au serveur, éteint temporairement le projet, effectue un git pull et redémarre le conteneur avec les changements.
 
 ## Github-pages
-Comme nous utilisation Github, nous avons accès à GitHub Pages. Ce dernier va nous servir afin de publier les rapports de Coverage de Jacoco et PiTest.
+Comme nous utilisation Github, nous avons accès à GitHub Pages en suivant ce [tutoriel](https://hackernoon.com/adding-test-coverage-badge-on-github-without-using-third-party-services). Ce dernier va nous servir afin de publier les rapports de Coverage de Jacoco et PiTest.
 Comme vous pouvez le voir ici : 
 Coverage Jacoco (Vous pouvez cliquer) : [![Test Coverage](https://github.com/HiroKX/SondageSpringBoot/blob/gh-pages/jacoco/jacoco.svg)](https://hirokx.github.io/SondageSpringBoot/jacoco)
 
