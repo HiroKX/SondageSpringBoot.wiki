@@ -52,7 +52,7 @@ Celle-ci va utiliser le fichier docker-compose.yml et le Dockerfile afin de cré
 2. Une base de donnée
 Et permettant au connexion externe de se connecter au projet par un port définis dans la configuration .env du projet.
 
-Pour notre projet, nous avons décidé d'utiliser une base de donnée Postgres dans la configuration Docker. Celle-ci n'est pas accessible en dehors du conteneur.
+Pour notre projet, nous avons décidé d'utiliser une base de donnée Postgres dans la configuration Docker. Celle-ci est accessible en dehors du conteneur de base mais il est facilement modifiable afin d'éviter cela.
 
 Lors de la mise en place de ce dernier, nous avons rencontré quelques problèmes sur l'utilisation des variables partagés. Comme dans la configuration précédente, il est possible d'intégrer des variables d'environnement propre au projet (Ex: Changer le profil de l'application ou encore l'url de la base de donnée).
 
