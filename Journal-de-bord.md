@@ -60,6 +60,15 @@ Le fonctionnement sera le même en Local ou sur un Serveur (Il faut tout de mêm
 Une feature est également ajouté en Local (Sur machine perso) : [Adminer](https://www.adminer.org/), un interface de gestion de base de donnée très léger.
 
 ## Environnement public
+Pour déployer sur notre environnement public, nous possédions déjà un serveur (VPS) loué chez OVH ainsi qu'un nom de domaine.
+Le serveur possède un serveur HTTP nginx et est sécurisé à l'aide plusieurs système.
+
+Sur le serveur le projet tourne sur l'environnement Docker et tout les ports autres que HTTP et SSH sont fermés.
+
+Nous avons alors créer une GitHub Actions de CD permettant de faire un déploiement automatique sur le serveur grâce à une authentification à l'aide de clef ssh.
+
+Cette Actions se connecte donc au serveur, éteint temporairement le projet, effectue un git pull et redémarre le conteneur avec les changements.
+
 ## Github-pages
 
 # Tests
