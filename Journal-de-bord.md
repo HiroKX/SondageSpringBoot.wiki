@@ -43,6 +43,22 @@ En effet, la machine doit posséder :
 3. Serveur HTTP (Type : nginx ou apache) Dans le cas du déploiement sur un serveur à distance.
 
 ## Docker
+Comme expliqué précédemment, nous avons préparé une configuration Docker permettant à l'utilisateur une solution "clés en main". Celui-ci n'a besoin d'avoir sur sa machine que le programme [Docker](https://www.docker.com/). Cela nous permet de lancer le projet d'une seule ligne de commande 
+```bash
+docker-compose up -d --build
+```
+Celle-ci va utiliser le fichier docker-compose.yml et le Dockerfile afin de créer un environnement virtuel (un container) configurant automatiquement : 
+1. JAVA 19
+2. Une base de donnée
+Et permettant au connexion externe de se connecter au projet par un port définis dans la configuration .env du projet.
+
+Pour notre projet, nous avons décidé d'utiliser une base de donnée Postgres dans la configuration Docker. Celle-ci n'est pas accessible en dehors du conteneur.
+
+Lors de la mise en place de ce dernier, nous avons rencontré quelques problèmes sur l'utilisation des variables partagés. Comme dans la configuration précédente, il est possible d'intégrer des variables d'environnement propre au projet (Ex: Changer le profil de l'application ou encore l'url de la base de donnée).
+
+Le fonctionnement sera le même en Local ou sur un Serveur (Il faut tout de même un serveur HTTP sur le serveur).
+Une feature est également ajouté en Local (Sur machine perso) : [Adminer](https://www.adminer.org/), un interface de gestion de base de donnée très léger.
+
 ## Environnement public
 ## Github-pages
 
