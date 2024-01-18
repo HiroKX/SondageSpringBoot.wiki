@@ -17,10 +17,15 @@ SERVER_PORT= # Ex : 8090
 ```
 
 DB_USERNAME : le login avec lequel vous accèderez à la base
+
 DB_PASSWORD : le mot de passe avec lequel vous accèderez à la base
+
 DB_NAME : le nom de la base
+
 ADMINER_PORTS : le port d'entrée de la base adminer
+
 DB_PORTS : le port d'entrée de la base PostgreSQL
+
 SERVER_PORT : le port d'entrée du serveur
 
 Dans le fichier Dockerfile, il faut modifier la variable EXPOSE par le port voulu pour l'exécution de l'application.
