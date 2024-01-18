@@ -2,6 +2,8 @@
 
 Cette page est destinée à expliquer les choix techniques, la méthodologie employée pour comprendre, déployer et tester ce projet.
 
+//EXPLIQUER L UTILISATION DE GITHUB ET PAS GITLAB
+
 # Code existant
 
 Nous avons voulu dans un premier temps comprendre comment fonctionnait l'application.
@@ -70,6 +72,11 @@ Nous avons alors créer une GitHub Actions de CD permettant de faire un déploie
 Cette Actions se connecte donc au serveur, éteint temporairement le projet, effectue un git pull et redémarre le conteneur avec les changements.
 
 ## Github-pages
+Comme nous utilisation Github, nous avons accès à GitHub Pages. Ce dernier va nous servir afin de publier les rapports de Coverage de Jacoco et PiTest.
+Comme vous pouvez le voir ici : 
+Coverage Jacoco (Vous pouvez cliquer) : [![Test Coverage](https://github.com/HiroKX/SondageSpringBoot/blob/gh-pages/jacoco/jacoco.svg)](https://hirokx.github.io/SondageSpringBoot/jacoco)
+
+[Pitest Mutation Coverage](https://hirokx.github.io/SondageSpringBoot/pitest)
 
 # Tests
 ## Tests unitaires
