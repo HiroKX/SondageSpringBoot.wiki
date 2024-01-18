@@ -23,7 +23,25 @@ Par mis les problèmes :
 # API
 
 # Déploiement
+Dès le début du projet, nous avons mis un poing d'honneur à faire en sorte que notre projet soit facilement déployable sur beaucoup d'environnement.
+Nous avons alors pensé à 2 stratégie : 
+1. Utilisation des outils de Springboot
+2. Utilisation de Docker
+Ces deux stratégies sont très différente et sont complémentaire. L'une permet d'installer le projet de façon classique avec un petit peu de mise en place alors que l'autre solution est une solution "clés en main" sous condition d'avoir Docker installé sur sa machine.
+
 ## Local
+Pour l'installation de ce projet au local, Springboot fourni une documentation présente [ici](https://docs.spring.io/spring-boot/docs/current/reference/html/application-properties.html). 
+
+Celle-ci indique l'utilisation de fichier nommé "application.properties" qui permettent de donner des variables à notre projet afin qu'il puisse s'exécuter proprement. (Ex: Lien de la base de donnée, Driver de la base, etc...)
+
+Mais également, elle permet d'indiqué le profil de l'application, il s'agit d'une variable qui va indiqué si le projet tourne dans un environnement local, de test ou encore en production. Cela permet à l'application de rechercher d'autres variables d'environnement spécifique à chaque profil (Ex: profil=local, alors le fichier application-local.properties sera utilisé). Le but étant d'affiner ces variables en fonction de chaque environnement d'éxecution.
+
+Le déploiement en local nécessite de la mise en place afin de pouvoir correctement s'éxecuter.
+En effet, la machine doit posséder : 
+1. JAVA Version 19+
+2. Une base de donnée
+3. Serveur HTTP (Type : nginx ou apache) Dans le cas du déploiement sur un serveur à distance.
+
 ## Docker
 ## Environnement public
 ## Github-pages
