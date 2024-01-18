@@ -80,6 +80,11 @@ Coverage Jacoco (Vous pouvez cliquer) : [![Test Coverage](https://github.com/Hir
 
 # Tests
 ## Tests unitaires
+
+(à confirmer)
+
+Nous avons effectué des tests unitaires sur les services et les contrôleurs en mockant nos données. Nous avons donc utilisé JUnit afin d'effectuer ces tests et mockito pour le mocking des valeurs.
+
 ## Tests d'implémentation
 ## Tests E2E
 
