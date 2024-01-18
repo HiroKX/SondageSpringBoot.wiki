@@ -34,7 +34,7 @@ Dans le fichier Dockerfile, il faut modifier la variable EXPOSE par le port voul
 
 # Tests du projet
 
-Pour lancer les tests du projet, utilisez la commande : ``mvn test``
+Pour lancer les tests du projet, utilisez la commande : `mvn test`
 
 # Lancer le projet
 
