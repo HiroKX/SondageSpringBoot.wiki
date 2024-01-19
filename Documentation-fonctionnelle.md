@@ -1,14 +1,14 @@
 # Setup du projet
 
 ## Local
-### Prérequis :
+### Prérequis 
 * Base de données
 Nous vous conseillons d'utiliser une base de données [PostGreSQL](https://www.postgresql.org/)
 
 * Java 19
 Téléchargeable [ici](https://www.oracle.com/java/technologies/javase/jdk19-archive-downloads.html)
 
-### Installation : 
+### Installation 
 Dans le fichier [application-local.properties](https://github.com/HiroKX/SondageSpringBoot/blob/56-fix-du-readme/src/test/resources/application.properties), il vous faut renseigner les variables de connexion propres à votre base de donnée.
 Il s'agit du port, du nom d'utilisateur, du mot de passe et du nom de la base de donnée.
 
