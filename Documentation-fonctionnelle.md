@@ -1,5 +1,56 @@
 # Setup du projet
 
+## Local
+### Prérequis :
+* Base de données
+Nous vous conseillons d'utiliser une base de données [PostGreSQL](https://www.postgresql.org/)
+
+* Java 19
+Téléchargeable [ici](https://www.oracle.com/java/technologies/javase/jdk19-archive-downloads.html)
+
+### Installation : 
+Dans le fichier [application-local.properties](https://github.com/HiroKX/SondageSpringBoot/blob/56-fix-du-readme/src/test/resources/application.properties), il vous faut renseigner les variables de connexion propres à votre base de donnée.
+Il s'agit du port, du nom d'utilisateur, du mot de passe et du nom de la base de donnée.
+
+Une fois que tout ceci est fait, il vous suffit de lancer le programme [MySurveyApplication](https://github.com/HiroKX/SondageSpringBoot/blob/56-fix-du-readme/src/main/java/fr/univ/lorraine/ufr/mim/m2/gi/mysurvey/MySurveyApplication.java).
+
+## Docker
+Nous recommandons l'utilisation de Docker car il permet de contenir votre application dans un environnement qui n'atteint pas votre machine.
+Il est tout de même recommander d'utiliser JAVA19 si vous voulez modifier le projet.
+
+### Prérequis
+Afin de pouvoir lancer correctement ce projet de cette façon, il vous faut :
+
+1. Un environnement Docker sur votre machine
+
+Et c'est tout !
+
+### Installation
+
+Il est possible d'augmenter la sécurité de votre application lors du déploiement du conteneur en refusant les connexions à la base de donnée pour chaque requête provenant de l'exterieur du conteneur.
+Pour ce faire, il suffit de retirer ces [ligne](https://github.com/HiroKX/SondageSpringBoot/blob/develop/docker-compose.yml#L25-L26) dans votre docker-compose.ml.
+
+Pour déployer ce conteneur : 
+1. Installez docker.
+2. Créez un fichier .env dans le root du projet et éditez la configuration : 
+```bash
+SPRING_PROFILES_ACTIVE=local
+DB_USERNAME= # Ex : postgres
+DB_PASSWORD= # Ex : admin
+DB_NAME= # Ex : MySurvey
+DB_URL="jdbc:postgresql://db:5432"
+SERVER_PORT= # Ex : 8090
+ADMINER_PORTS= # Ex : 8081 Optionnel si vous ne souhaitez pas que votre interface adminer soit accessible de l'exterieur.
+DB_PORTS= # Ex : 5432 Optionnel si vous ne souhaitez pas que votre database soit accessible de l'exterieur.
+```
+
+Il vous faut également, dans le fichier Dockerfile, modifier la variable d'environnement **EXPOSE** (Ligne 21) en y affectant votre SERVER_PORT.
+
+3. Ouvrez un **CMD** dans le root du projet et exécutez la commande suivante :
+``` docker-compose up --build```
+
+
+
 Nous avons mis en place un docker déployant : 
 * Une base de donnée PostgreSQL
 * Une interface d'administration de la base de donnée Adminer
