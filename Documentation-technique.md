@@ -9,6 +9,36 @@ Afin de pouvoir comprendre comment l'api fonctionne, voici le descriptif de chaq
 * La documentation de l'API REST est disponible via : https://sondage.ronde-lingons.fr/v3/api-docs
 * La documentation de l'API REST lisible est disponible via Swagger : https://sondage.ronde-lingons.fr/swagger-ui/index.html
 
+# Routes HTTP
+### Sondage
+- **GET** /api/sondage/{id} - Obtenez un sondage
+- **PUT** /api/sondage/{id} - Mettez à jour un sondage
+- **DELETE** /api/sondage/{id} - Supprimez un sondage
+- **GET** /api/sondage/ - Obtenez tous les sondages
+- **POST** /api/sondage/ - Créez un nouveau sondage
+
+### Participant
+- **GET** /api/participant/{id} - Obtenez un participant
+- **GET** /api/participant/ - Obtenez tous les participants
+- **POST** /api/participant/ - Créez un nouveau participant
+- **PUT** /api/participant/{id} - Mettez à jour un participant
+- **DELETE** /api/participant/{id} - Supprimez un participant
+
+### Commentaire
+- **PUT** /api/commentaire/{id} - Mettez à jour un commentaire
+- **DELETE** /api/commentaire/{id} - Supprimez un commentaire
+- **GET** /api/sondage/{id}/commentaires - Obtenez les commentaires d'un sondage
+- **POST** /api/sondage/{id}/commentaires - Créez un commentaire pour un sondage
+
+### Dates
+- **GET** /api/sondage/{id}/dates - Obtenez les dates d'un sondage
+- **POST** /api/sondage/{id}/dates - Créez une date pour un sondage
+- **GET** /api/sondage/{id}/maybe - Obtenez les meilleures dates pour un sondage
+- **GET** /api/sondage/{id}/best - Obtenez les meilleures dates pour un sondage
+- **DELETE** /api/date/{id} - Supprimez une date
+
+### Participation
+- **POST** /api/date/{id}/participer - Participez à une date
 
 
 # Pipeline
