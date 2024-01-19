@@ -8,7 +8,7 @@ Pour ce faire, certains packages sont disponibles sur internet, voici ceux que n
 * Swagger
 * SonarCloud
 
-## JaCoCo
+### JaCoCo
 Il s'agit d'un outil de couverture de code pour Java, il est utilisé pour mesurer la quantité de code qui a été exécutée lors de l'exécution de tests automatisés. Cela nous permet de trouver et d'éliminer les morceaux de code qui n'ont pas été testés.
 Dans notre cas, nous l'avons utilisé pour : 
 * Evaluation de la qualité des tests
