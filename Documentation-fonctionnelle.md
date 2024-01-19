@@ -42,7 +42,7 @@ Pour cela, il vous suffit de retirer [ces lignes](https://github.com/HiroKX/Sond
 Pour déployer le conteneur : 
 1. Installez docker
 2. Créez un fichier .env dans le root du projet et éditez la configuration : 
-```bash
+> ```bash
 SPRING_PROFILES_ACTIVE=local
 DB_USERNAME= # Ex : postgres
 DB_PASSWORD= # Ex : admin
@@ -52,13 +52,12 @@ SERVER_PORT= # Ex : 8090
 ADMINER_PORTS= # Ex : 8081 Optionnel si vous ne souhaitez pas que votre interface adminer soit accessible de l'exterieur.
 DB_PORTS= # Ex : 5432 Optionnel si vous ne souhaitez pas que votre database soit accessible de l'exterieur.
 ```
-- DB_USERNAME : le login avec lequel vous accèderez à la base
-- DB_PASSWORD : le mot de passe avec lequel vous accèderez à la base
-- DB_NAME : le nom de la base
-- ADMINER_PORTS : le port d'entrée de la base adminer
-- DB_PORTS : le port d'entrée de la base PostgreSQL
-
-SERVER_PORT : le port d'entrée du serveur
+>> - DB_USERNAME : le login avec lequel vous accèderez à la base
+>>  - DB_PASSWORD : le mot de passe avec lequel vous accèderez à la base
+>> - DB_NAME : le nom de la base
+>> - ADMINER_PORTS : le port d'entrée de la base adminer
+>> - DB_PORTS : le port d'entrée de la base PostgreSQL
+>> - SERVER_PORT : le port d'entrée du serveur
 
 3. Il vous faut également modifier la variable d'environnement **EXPOSE** (Ligne 21) dans le fichier Dockerfile en y affectant votre SERVER_PORT ;
 
