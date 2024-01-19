@@ -8,21 +8,31 @@ Pour ce faire, certains packages sont disponibles sur internet, voici ceux que n
 * Swagger
 * SonarCloud
 
+### JUnit 5
+
 ### JaCoCo
 Il s'agit d'un outil de couverture de code pour Java, il est utilisé pour mesurer la quantité de code qui a été exécutée lors de l'exécution de tests automatisés. Cela nous permet de trouver et d'éliminer les morceaux de code qui n'ont pas été testés.
 Dans notre cas, nous l'avons utilisé pour : 
 * Evaluation de la qualité des tests
 * Détection des zones non testées
-* Intégration continue
+* Intégration continue :
 Il s'agit d'une partie nous permettant de vérifier cette couverture avant chaque pull request ou push sur notre branche de développement et principale.
-* Rapports
+* Rapports : 
 Il permet également de créer des rapports visible sous la forme d'un site html, permettant d'avoir un visuel sur ce qui va et ne va pas.
 
-## PiTest
+### PiTest
+Pitest est un outil de couverture de mutation pour les projets Java. Il mesure la qualité de nos tests en générant des mutations dans le code source et vérifie si nos tests automatisés détectent ces mutations. Dans notre cas, il est complémentaire et ajoute une couche à JaCoCo. Nous l'avons utilisé pour :
 
-## Swagger
+* Évaluer la qualité de nos tests : Il permet de modifier notre code afin de vérifier la solidité de notre code en cas d'oublis de certains éléments.
+Exemple : Suppression de ligne, Suppression d'un paramètre, etc...
+* Détecter les zones non testées
+* Intégration continue :
+Comme pour JaCoCo, il nous est possible de vérifier tout cela dans notre Intégration continue et d'ajouter un trigger permettant de vérifier le taux de couverture et de mutation.
+* Créer des rapports visuels pour une meilleure compréhension de la couverture de mutation
 
-## SonarCloud
+### Swagger
+
+### SonarCloud
 
 
 
