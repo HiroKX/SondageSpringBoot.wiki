@@ -3,6 +3,7 @@
 Pour ce projet, nous avons voulu améliorer la qualité de code et la maintenabilité. 
 Pour ce faire, certains packages sont disponibles sur internet, voici ceux que nous avons sélectionnés :
 * [JUnit 5](https://github.com/HiroKX/SondageSpringBoot/wiki/Documentation-technique#junit-5)
+* [REST Assured](https://github.com/HiroKX/SondageSpringBoot/wiki/Documentation-technique#rest-assured)
 * [Checkstyle](https://github.com/HiroKX/SondageSpringBoot/wiki/Documentation-technique#checkstyle)
 * [JaCoCo](https://github.com/HiroKX/SondageSpringBoot/wiki/Documentation-technique#jacoco)
 * [PiTest](https://github.com/HiroKX/SondageSpringBoot/wiki/Documentation-technique#pitest)
@@ -15,26 +16,46 @@ JUnit est un framework de test unitaire pour les projets Java. Il permet de cré
 * Écrire des tests unitaires pour nos classes et méthodes
 * Automatiser l'exécution de ces tests
 * Vérifier que notre code produit les résultats attendus
-* Détecter rapidement les erreurs et les bogues pendant le développement
+* Détecter rapidement les erreurs et les bugs pendant le développement
 
-Pour lancer tout les tests (Besoin d'une base de donnée UP) : 
+Pour lancer tous les tests (Besoin d'une base de donnée UP) : 
 ```bash
 mvn test
 ```
 
-Pour lancer tout les tests unitaires : 
+Pour lancer tous les tests unitaires : 
 ```bash
 mvn test -Dtest=*UnitTest
 ```
 
-
-Pour lancer tout les tests End-To-End (Besoin d'une base de donnée UP) : 
+Pour lancer tous les tests End-To-End (Besoin d'une base de donnée UP) : 
 ```bash
 mvn test -Dtest=*E2ETest
 ```
 
+### REST Assured
+REST Assured est une librairie disponible pour Java et Ruby permettant d'effectuer des requêtes REST simplement et prenant la forme de tests similaires à des tests unitaires. Son utilisation est pratique lorsque l'on souhaite effectuer des tests End to End sur son application. Nous l'avons utilisé pour : 
+* Ecrire des tests e2e
+* Automatiser ces tests
+* Vérifier que le code produit les comportements attendus par les différents scénarios du sujet
+* Tester le CRUD des différents model
+* Détecter les erreurs de comportements non volontaires
+* Détecter les codes HTTP qui ne correspondaient pas ou n'étaient pas clairs
+
+La syntaxe de REST Assured respecte la notation Gherkin, elle permet d'être assez clair pour le lecteur, à condition de ne pas avoir trop de tests dans la même classe : 
+```Java
+given(). 
+        param("x", "y"). 
+        header("z", "w").
+when().
+Method().
+Then(). 
+        statusCode(XXX).
+        body("x, ”y", equalTo("z"));
+```
+
 ### Checkstyle
-Checkstyl est un outil permettant la vérification des styles pour un développeur. Il vérifie les bonnes pratiques et l'utilisation de méthodes et fonctions non dépréciés par exemple.
+Checkstyle est un outil permettant la vérification des styles pour un développeur. Il vérifie les bonnes pratiques et l'utilisation de méthodes et fonctions non dépréciés par exemple.
 
 A la fin de son travail, il génère un rapport permettant de comprendre ce qui ne va pas.
 
@@ -46,7 +67,7 @@ mvn checkstyle:check
 ### JaCoCo
 Il s'agit d'un outil de couverture de code pour Java, il est utilisé pour mesurer la quantité de code qui a été exécutée lors de l'exécution de tests automatisés. Cela nous permet de trouver et d'éliminer les morceaux de code qui n'ont pas été testés.
 Dans notre cas, nous l'avons utilisé pour : 
-* Evaluation de la qualité des tests
+* L'évaluation de la qualité des tests
 * Détection des zones non testées
 * Intégration continue :
 Il s'agit d'une partie nous permettant de vérifier cette couverture avant chaque pull request ou push sur notre branche de développement et principale.
@@ -161,6 +182,3 @@ Elle nous sert à chaque fois qu'une pull request sur develop ou sur notre branc
 Cette pipeline Github utilisée pour vérifier les erreurs sur notre projet. Ici, nous suivons les normes qui sont présentes [ici](https://checkstyle.org/google_style.html).
 
 Elle inclut des étapes pour la construction du projet et la vérification statiques des styles.
-
-
-# Packages maven / import Java spcifiques : 
