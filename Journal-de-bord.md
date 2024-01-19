@@ -2,7 +2,9 @@
 
 Cette page est destinée à expliquer les choix techniques, la méthodologie employée pour comprendre, déployer et tester ce projet.
 
-//EXPLIQUER L UTILISATION DE GITHUB ET PAS GITLAB
+Pour ce projet, nous avons décidé d'utiliser GitHub comme gestionnaire de version.
+Nous l'avons choisis par rapport à Gitlab car c'est un outil que nous utilisons tous plus fréquemment et qui offre des fonctionnalités similaire à ce dernier.
+EN plus de cela, nous avons pu utiliser le système de GitHub Pages qui nous permet de déployer une branche, nous permettant ainsi de déployer nos coverage et rapports de test.
 
 # Code existant
 
