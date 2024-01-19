@@ -3,18 +3,18 @@ Bienvenue dans le wiki du projet !
 
 # Sommaire du wiki
 
-* Documentation fonctionnelle
+* [Documentation fonctionnelle](https://github.com/HiroKX/SondageSpringBoot/wiki/Documentation-fonctionnelle)
 
-Dans cette section, sont expliquées les étapes de setup afin de tester et/ou lancer l'application
+Dans cette section sont expliquées les étapes de setup afin de lancer et/ou tester l'application.
 
-* Documentation technique
+* [Documentation technique](https://github.com/HiroKX/SondageSpringBoot/wiki/Documentation-technique)
 
-Dans cette section sont listés les techniques et outils utilisés
+Dans cette section sont listés les techniques et outils utilisés afin de construire l'API et la pipeline de CI/CD.
 
-* Journal de bord
+* [Journal de bord](https://github.com/HiroKX/SondageSpringBoot/wiki/Journal-de-bord)
 
-Dans cette section sont expliqués le cheminement de pensée ainsi que les avancées globales sur ce projet.
+Dans cette section sont expliqués le cheminement de pensée ainsi que les avancées globales sur le projet.
 
-* Rapports de tests
+* [Rapports de tests](https://github.com/HiroKX/SondageSpringBoot/wiki/Rapports-de-tests)
 
-Dans cette section sont expliqués les avancées sur l'analyse du code et l'utilisation des tests unitaires et e2e.
+Dans cette section sont expliqués les plugins utilisés ainsi que les avancées sur l'analyse du code via l'utilisation de tests unitaires et end-to-end.
