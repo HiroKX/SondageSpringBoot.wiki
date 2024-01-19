@@ -42,7 +42,7 @@ Pour cela, il vous suffit de retirer [ces lignes](https://github.com/HiroKX/Sond
 Pour déployer le conteneur : 
 1. Installez docker
 2. Créez un fichier .env dans le root du projet et éditez la configuration : 
-> ```bash
+```bash
 SPRING_PROFILES_ACTIVE=local
 DB_USERNAME= # Ex : postgres
 DB_PASSWORD= # Ex : admin
