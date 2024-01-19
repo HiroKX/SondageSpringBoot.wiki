@@ -31,7 +31,7 @@ Et c'est tout !
 
 ### Installation
 
-Nous avons mis en place un docker déployant : 
+Nous avons mis en place un conteneur docker déployant : 
 * Une base de donnée PostgreSQL
 * Une interface d'administration de la base de donnée Adminer
 * L'application dans un environnement Ubuntu, afin qu'elle soit build et exécutée
