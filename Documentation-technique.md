@@ -114,8 +114,17 @@ Elle inclut des étapes pour la construction de la base de donnée, la construct
 
 Elle nous sert à chaque fois qu'il y a un push/pull request sur develop ou sur notre branche principale. Evitant ainsi de push/merge du code qui ne compile pas ou ne remplissant pas les conditions des test End-To-End.
 
-* **Tests E2E:**
-* **Checkstyle:**
-* **pages-build-deployment:**
+* **CD.yml:**
+Cette pipeline GitHub est utilisée pour déployer notre projet sur un serveur à distance, le rendant ainsi accessible à tout le monde.
+
+Elle inclut des étapes pour la connexion au serveur à distance en ssh, la récupération du dépot distant et le déploiement grâce à Docker.
+
+Elle nous sert à chaque fois qu'une pull request sur develop ou sur notre branche principale est acceptée.
+
+* **Checkstyle.yml:**
+Cette pipeline Github utilisée pour vérifier les erreurs sur notre projet. Ici, nous suivons les normes qui sont présentes [ici](https://checkstyle.org/google_style.html).
+
+Elle inclut des étapes pour la construction du projet et la vérification statiques des styles.
+
 
 # Packages maven / import Java spcifiques : 
