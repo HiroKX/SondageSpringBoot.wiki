@@ -27,6 +27,11 @@ Et c'est tout !
 
 ### Installation
 
+Nous avons mis en place un docker déployant : 
+* Une base de donnée PostgreSQL
+* Une interface d'administration de la base de donnée Adminer
+* L'application dans un environnement Ubuntu qui sera build et lancée.
+
 Il est possible d'augmenter la sécurité de votre application lors du déploiement du conteneur en refusant les connexions à la base de donnée pour chaque requête provenant de l'exterieur du conteneur.
 Pour ce faire, il suffit de retirer ces [ligne](https://github.com/HiroKX/SondageSpringBoot/blob/develop/docker-compose.yml#L25-L26) dans votre docker-compose.ml.
 
@@ -44,33 +49,6 @@ ADMINER_PORTS= # Ex : 8081 Optionnel si vous ne souhaitez pas que votre interfac
 DB_PORTS= # Ex : 5432 Optionnel si vous ne souhaitez pas que votre database soit accessible de l'exterieur.
 ```
 
-Il vous faut également, dans le fichier Dockerfile, modifier la variable d'environnement **EXPOSE** (Ligne 21) en y affectant votre SERVER_PORT.
-
-3. Ouvrez un **CMD** dans le root du projet et exécutez la commande suivante :
-``` docker-compose up --build```
-
-
-
-Nous avons mis en place un docker déployant : 
-* Une base de donnée PostgreSQL
-* Une interface d'administration de la base de donnée Adminer
-* L'application dans un environnement Ubuntu qui sera build et lancée.
-
-Ce conteneur sera instancié via un fichier ".env"
-
-Afin de le déployer il faut :
-- Installer docker
-- Créer le fichier .env dans la racine du projet et éditer la configuration : 
-```
-SPRING_PROFILES_ACTIVE=local
-DB_USERNAME= # Ex : postgres
-DB_PASSWORD= # Ex : admin
-DB_NAME= # Ex : MySurvey
-DB_URL="jdbc:postgresql://db:5432"
-ADMINER_PORTS= # Ex : 8081
-DB_PORTS= # Ex : 5432
-SERVER_PORT= # Ex : 8090
-```
 
 DB_USERNAME : le login avec lequel vous accèderez à la base
 
@@ -83,6 +61,11 @@ ADMINER_PORTS : le port d'entrée de la base adminer
 DB_PORTS : le port d'entrée de la base PostgreSQL
 
 SERVER_PORT : le port d'entrée du serveur
+
+Il vous faut également, dans le fichier Dockerfile, modifier la variable d'environnement **EXPOSE** (Ligne 21) en y affectant votre SERVER_PORT.
+
+3. Ouvrez un **CMD** dans le root du projet et exécutez la commande suivante :
+``` docker-compose up --build```
 
 Dans le fichier Dockerfile, il faut modifier la variable EXPOSE par le port voulu pour l'exécution de l'application.
 
