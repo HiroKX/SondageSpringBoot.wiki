@@ -16,7 +16,57 @@ Comme précisé précédemment, nos tests sont ensuite exécutés par Maven grâ
 
 ## Tests d'intégration
 
+PAS DE TESTS D'INTEGRATION DANS LE PROJET : [voir ici](https://github.com/HiroKX/SondageSpringBoot/wiki/Journal-de-bord#tests-dimpl%C3%A9mentation)
+
 ## Tests E2E
+
+Pour les tests, nous nous sommes servis du package RestAssured, qui permet d'effectuer des requêtes REST dans un fonctionnement similaire à du test unitaire. On ne mocke donc rien et on effectue des tests sur tout le routing du code.
+
+Pour le développement, nous avons d'abord codé toutes les requêtes dans la manière proposée par RestAssured : 
+
+```Java
+        return given()
+                .header("accept", "*/*")
+                .header("Content-type", "application/json")
+                .body({"Json" : "xxx")
+                .when()
+                .post(/api/x/x)
+                .then()
+                .extract().response();
+    }
+```
+
+Nous estimions que bien que nous avions du code dupliqué sur beaucoup de tests, il était plus clair pour le lecteur de comprendre ce que cela pouvait représenter. Finalement, devant la longueur gigantesque de code que cette méthode imposait, nous avons finalement opté pour le refactoring du code dans des méthodes spécifiques au POST / GET / DELETE et PUT. Nous avons également généré des méthodes pour générer les JSON afin de rendre le code plus propre et plus compact.
+
+```Java
+
+// Exemple Méthode POST
+    public static Response dbPOST(String path, String requestBody ) {
+        return given()
+                .header("accept", "*/*")
+                .header("Content-type", "application/json")
+                .body(requestBody)
+                .when()
+                .post(path)
+                .then()
+                .extract().response();
+    }
+
+// Exemple génération JSON pour un POST depuis un Participant
+public static String generateParticipantPOSTBody(Participant participant) {
+        return "{\n" +
+                "\"participantId\" : " + participant.getParticipantId() + ",\n" +
+                "\"nom\" : \"" + participant.getNom() + "\",\n" +
+                "\"prenom\" : \"" + participant.getPrenom() + "\"\n" +
+                "}";
+    }
+// Exemple de Test sur un POST DateSondage
+        Date fixedDate = new Date(futureDate.getTime()+300000);
+        requestBody = DateSondageSampleE2E.generateDateSondagePOSTBody(fixedDate);
+        response = CrudRestAssured.dbPOST("/api/datesondage/"+createdSondageID, requestBody);
+        assertEquals(201, response.statusCode());
+```
+Grâce à ce refactoring, les classes de test E2E ont pu diviser leurs lignes de codes par 5 et être beaucoup plus agréables à la lecture.
 
 
 # Rapports de tests final : 
