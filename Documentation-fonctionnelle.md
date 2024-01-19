@@ -75,7 +75,7 @@ Dans le fichier Dockerfile, il faut modifier la variable EXPOSE par le port voul
 
 Pour lancer les tests du projet, utilisez la commande : `mvn test`
 
-# Lancer le projet localement
+# Accès au projet
 
 Pour lancer le projet il faut exécuter le fichier ``MySurveyApplication``
 
