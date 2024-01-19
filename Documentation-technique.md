@@ -5,10 +5,12 @@ Pour ce faire, certains packages sont disponibles sur internet, voici ceux que n
 * [JUnit 5](https://github.com/HiroKX/SondageSpringBoot/wiki/Documentation-technique#junit-5)
 * [REST Assured](https://github.com/HiroKX/SondageSpringBoot/wiki/Documentation-technique#rest-assured)
 * [Checkstyle](https://github.com/HiroKX/SondageSpringBoot/wiki/Documentation-technique#checkstyle)
+* [Adminer]((https://github.com/HiroKX/SondageSpringBoot/wiki/Documentation-technique#adminer)
 * [JaCoCo](https://github.com/HiroKX/SondageSpringBoot/wiki/Documentation-technique#jacoco)
 * [PiTest](https://github.com/HiroKX/SondageSpringBoot/wiki/Documentation-technique#pitest)
 * [Swagger](https://github.com/HiroKX/SondageSpringBoot/wiki/Documentation-technique#swagger)
 * [SonarCloud](https://github.com/HiroKX/SondageSpringBoot/wiki/Documentation-technique#sonarcloud)
+* [Docker](https://github.com/HiroKX/SondageSpringBoot/wiki/Documentation-technique#Docker)
 
 ### JUnit 5
 JUnit est un framework de test unitaire pour les projets Java. Il permet de créer et d'exécuter des tests automatisés pour vérifier le bon fonctionnement des différentes parties de notre code. Nous l'avons utilisé pour :
@@ -64,6 +66,9 @@ Pour l'utiliser :
 mvn checkstyle:check
 ```
 
+### Adminer
+Adminer est une interface de gestion de base de données très simplifiée et légère en PHP qui permet de visualiser et éditer sa base de manière très facile.
+
 ### JaCoCo
 Il s'agit d'un outil de couverture de code pour Java, il est utilisé pour mesurer la quantité de code qui a été exécutée lors de l'exécution de tests automatisés. Cela nous permet de trouver et d'éliminer les morceaux de code qui n'ont pas été testés.
 Dans notre cas, nous l'avons utilisé pour : 
@@ -106,6 +111,10 @@ SonarCloud est une plateforme d'analyse de code qui vise à améliorer la qualit
 * Encourager les meilleures pratiques de développement en mettant en évidence les zones qui nécessitent une amélioration.
 
 Tout est automatiquement lancé grâce à SonarCloud.
+
+### Docker
+
+Docker nous permet de créer des images de l'application, de la base de données et d'adminer afin d'avoir un environnement similaire à toutes les exécutions. Si le conteneur fonctionne pour quelqu'un, il fonctionnera forcément pour tout le monde
 
 # API REST
 Nous avons fait le choix d'utiliser Swagger afin de fournir à l'utilisateur une interface web affichant et décrivant notre API.
