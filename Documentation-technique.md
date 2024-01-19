@@ -3,6 +3,7 @@
 Pour ce projet, nous avons voulu améliorer la qualité de code et la maintenabilité. 
 Pour ce faire, certains packages sont disponibles sur internet, voici ceux que nous avons sélectionnés :
 * JUnit 5
+* Checkstyle
 * JaCoCo
 * PiTest
 * Swagger
@@ -15,6 +16,11 @@ JUnit est un framework de test unitaire pour les projets Java. Il permet de cré
 * Automatiser l'exécution de ces tests
 * Vérifier que notre code produit les résultats attendus
 * Détecter rapidement les erreurs et les bogues pendant le développement
+
+### Checkstyle
+Checkstyl est un outil permettant la vérification des styles pour un développeur. Il vérifie les bonnes pratiques et l'utilisation de méthodes et fonctions non dépréciés par exemple.
+
+A la fin de son travail, il génère un rapport permettant de comprendre ce qui ne va pas.
 
 ### JaCoCo
 Il s'agit d'un outil de couverture de code pour Java, il est utilisé pour mesurer la quantité de code qui a été exécutée lors de l'exécution de tests automatisés. Cela nous permet de trouver et d'éliminer les morceaux de code qui n'ont pas été testés.
