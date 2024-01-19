@@ -37,7 +37,7 @@ Nous avons mis en place un conteneur docker déployant :
 * L'application dans un environnement Ubuntu, afin qu'elle soit build et exécutée
 
 Il est possible d'augmenter la sécurité de votre application lors du déploiement du conteneur en refusant les connexions à la base de données pour chaque requête provenant de l'extérieur du conteneur.
-Pour cela, il vous suffit de retirer ces [lignes](https://github.com/HiroKX/SondageSpringBoot/blob/develop/docker-compose.yml#L25-L26) de votre docker-compose.ml.
+Pour cela, il vous suffit de retirer [ces lignes](https://github.com/HiroKX/SondageSpringBoot/blob/develop/docker-compose.yml#L25-L26) de votre docker-compose.ml.
 
 Pour déployer le conteneur : 
 1. Installez docker
