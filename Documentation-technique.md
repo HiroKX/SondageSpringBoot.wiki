@@ -13,3 +13,5 @@
 * **Tests E2E:**
 * **Checkstyle:**
 * **pages-build-deployment:**
+
+# Packages maven / import Java spcifiques : 
