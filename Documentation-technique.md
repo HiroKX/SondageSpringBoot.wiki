@@ -31,7 +31,7 @@ Afin de pouvoir comprendre comment l'api fonctionne, voici le descriptif de chaq
 - **POST** /api/sondage/{id}/commentaires - Créez un commentaire pour un sondage
 
 ### Dates
-- **GET** /api/sondage/{id}/dates - Obtenez les dates d'un sondage
+- **GET** /api/sondage/{id}/dates - Obtenez les dates disponibles d'un sondage
 - **POST** /api/sondage/{id}/dates - Créez une date pour un sondage
 - **GET** /api/sondage/{id}/maybe - Obtenez les meilleures dates pour un sondage
 - **GET** /api/sondage/{id}/best - Obtenez les meilleures dates pour un sondage
