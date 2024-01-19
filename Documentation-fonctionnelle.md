@@ -5,12 +5,12 @@
 * **Base de données**
 
 
-Nous vous conseillons d'utiliser une base de données [PostGreSQL](https://www.postgresql.org/)
+Nous vous conseillons d'utiliser une base de données [PostGreSQL](https://www.postgresql.org/).
 
 * **Java 19**
 
 
-Téléchargeable [ici](https://www.oracle.com/java/technologies/javase/jdk19-archive-downloads.html)
+Téléchargeable [ici](https://www.oracle.com/java/technologies/javase/jdk19-archive-downloads.html).
 
 ### Installation 
 Dans le fichier [application-local.properties](https://github.com/HiroKX/SondageSpringBoot/blob/56-fix-du-readme/src/test/resources/application.properties), il vous faut renseigner les variables de connexion propres à votre base de données.
