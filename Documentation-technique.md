@@ -65,6 +65,11 @@ Exemple : Suppression de ligne, Suppression d'un paramètre, etc...
 Comme pour JaCoCo, il nous est possible de vérifier tout cela dans notre Intégration continue et d'ajouter un trigger permettant de vérifier le taux de couverture et de mutation.
 * Créer des rapports visuels pour une meilleure compréhension de la couverture de mutation
 
+Pour lancer un test de mutation, il faut avoir tout les tests au vert : 
+```
+mvn org.pitest:pitest-maven:mutationCoverage
+```
+
 ### Swagger
 Swagger est un outil qui permet de documenter et de tester les API. Il offre une manière de décrire les points d'entrée d'une API, les opérations qu'ils supportent, les paramètres nécessaires et les réponses possibles. Nous l'avons utilisé pour :
 
