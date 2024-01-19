@@ -17,10 +17,31 @@ JUnit est un framework de test unitaire pour les projets Java. Il permet de cré
 * Vérifier que notre code produit les résultats attendus
 * Détecter rapidement les erreurs et les bogues pendant le développement
 
+Pour lancer tout les tests (Besoin d'une base de donnée UP) : 
+```bash
+mvn test
+```
+
+Pour lancer tout les tests unitaires : 
+```bash
+mvn test -Dtest=*UnitTest
+```
+
+
+Pour lancer tout les tests End-To-End (Besoin d'une base de donnée UP) : 
+```bash
+mvn test -Dtest=*E2ETest
+```
+
 ### Checkstyle
 Checkstyl est un outil permettant la vérification des styles pour un développeur. Il vérifie les bonnes pratiques et l'utilisation de méthodes et fonctions non dépréciés par exemple.
 
 A la fin de son travail, il génère un rapport permettant de comprendre ce qui ne va pas.
+
+Pour l'utiliser : 
+```bash
+mvn checkstyle:check
+```
 
 ### JaCoCo
 Il s'agit d'un outil de couverture de code pour Java, il est utilisé pour mesurer la quantité de code qui a été exécutée lors de l'exécution de tests automatisés. Cela nous permet de trouver et d'éliminer les morceaux de code qui n'ont pas été testés.
@@ -31,6 +52,8 @@ Dans notre cas, nous l'avons utilisé pour :
 Il s'agit d'une partie nous permettant de vérifier cette couverture avant chaque pull request ou push sur notre branche de développement et principale.
 * Rapports : 
 Il permet également de créer des rapports visible sous la forme d'un site html, permettant d'avoir un visuel sur ce qui va et ne va pas.
+
+Il est lancé automatiquement lors de l'exécution de test.
 
 ### PiTest
 Pitest est un outil de couverture de mutation pour les projets Java. Il mesure la qualité de nos tests en générant des mutations dans le code source et vérifie si nos tests automatisés détectent ces mutations. Dans notre cas, il est complémentaire et ajoute une couche à JaCoCo. Nous l'avons utilisé pour :
