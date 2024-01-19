@@ -52,17 +52,11 @@ SERVER_PORT= # Ex : 8090
 ADMINER_PORTS= # Ex : 8081 Optionnel si vous ne souhaitez pas que votre interface adminer soit accessible de l'exterieur.
 DB_PORTS= # Ex : 5432 Optionnel si vous ne souhaitez pas que votre database soit accessible de l'exterieur.
 ```
-
-
-DB_USERNAME : le login avec lequel vous accèderez à la base
-
-DB_PASSWORD : le mot de passe avec lequel vous accèderez à la base
-
-DB_NAME : le nom de la base
-
-ADMINER_PORTS : le port d'entrée de la base adminer
-
-DB_PORTS : le port d'entrée de la base PostgreSQL
+- DB_USERNAME : le login avec lequel vous accèderez à la base
+- DB_PASSWORD : le mot de passe avec lequel vous accèderez à la base
+- DB_NAME : le nom de la base
+- ADMINER_PORTS : le port d'entrée de la base adminer
+- DB_PORTS : le port d'entrée de la base PostgreSQL
 
 SERVER_PORT : le port d'entrée du serveur
 
