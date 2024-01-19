@@ -38,7 +38,7 @@ Afin de pouvoir comprendre comment l'api fonctionne, le descriptif des routes es
 - **DELETE** /api/date/{id} - Supprimez une date
 
 ### Participation
-- **POST** /api/date/{id}/participer - Participez à une date
+- **POST** /api/date/{id}/participer - Votez pour une date
 
 
 # Pipeline
