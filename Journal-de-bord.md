@@ -94,5 +94,9 @@ Nous avons décidé, après concertation, de ne pas effectuer de tests d'implém
 
 Nous avons effectué quelques recherches pour savoir comment exécuter des tests E2E car nous n'en avions jamais fait jusque là, il nous a été compliqué dans un premier temps de comprendre comment les effectuer alors que nous n'avions pas d'interface graphique. Jusque là, les tests E2E ne représentaient que des tests de clics sur une interface graphique. Par la suite, nous avons compris qu'il fallait créer des scénarios qui permettaient d'exécuter le code qu'effectuerait ces tests de clics.
 
+Ces tests ont été très longs à implémenter, assez chaotiquement. Notre méthode de travail aurait pu être plus optimale à ce sujet. Nous avions un mode de fonctionnement hybride avec du Test-Driven-Development. On effectuait des modifications dans le code à mesure que les tests échouaient et l'on a repéré beaucoup de codes HTTP renvoyés mauvais ou des fonctionnements peu intuitifs ou ne fonctionnant pas du tout. Également, le fait que nous avons choisi de faire des scénarios, et donc des tests qui découlent des uns des autres fut horrible à corriger car une erreur en produisait 4 supplémentaires.
+
+Au final, ces tests ont demandé un temps important de développement, peut-être un peu trop ? Ils ne testent pas non plus tous les cas mais ils nous ont permis de grandement améliorer la qualité de code, tester les fonctionnalités et s'assurer qu'elles fonctionnent dans leur comportement "normal".
+
 # Code Coverage et qualité de tests
 Vous pouvez consulter cette partie [ici](https://github.com/HiroKX/SondageSpringBoot/wiki/Rapports-de-tests)
