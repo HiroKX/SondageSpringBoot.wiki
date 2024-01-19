@@ -9,6 +9,12 @@ Pour ce faire, certains packages sont disponibles sur internet, voici ceux que n
 * SonarCloud
 
 ### JUnit 5
+JUnit est un framework de test unitaire pour les projets Java. Il permet de créer et d'exécuter des tests automatisés pour vérifier le bon fonctionnement des différentes parties de notre code. Nous l'avons utilisé pour :
+
+* Écrire des tests unitaires pour nos classes et méthodes
+* Automatiser l'exécution de ces tests
+* Vérifier que notre code produit les résultats attendus
+* Détecter rapidement les erreurs et les bogues pendant le développement
 
 ### JaCoCo
 Il s'agit d'un outil de couverture de code pour Java, il est utilisé pour mesurer la quantité de code qui a été exécutée lors de l'exécution de tests automatisés. Cela nous permet de trouver et d'éliminer les morceaux de code qui n'ont pas été testés.
