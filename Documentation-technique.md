@@ -84,6 +84,8 @@ SonarCloud est une plateforme d'analyse de code qui vise à améliorer la qualit
 * Identifier et signaler les problèmes vulnérabilités de sécurité et les violations des normes de codage.
 * Encourager les meilleures pratiques de développement en mettant en évidence les zones qui nécessitent une amélioration.
 
+Tout est automatiquement lancé grâce à SonarCloud.
+
 # API REST
 Nous avons fait le choix d'utiliser Swagger afin de fournir à l'utilisateur une interface web affichant et décrivant notre API.
 
