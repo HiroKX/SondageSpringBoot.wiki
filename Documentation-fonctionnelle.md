@@ -73,9 +73,9 @@ Pour lancer les tests du projet, utilisez la commande : `mvn test`.
 
 Pour lancer le projet, il faut exécuter la classe compilée ``MySurveyApplication`` après avoir installé les dépendances Maven.
 
-- Accès à l'api Swagger : http://localhost/:{ VOTRE_SERVER_PORT }/swagger-ui.html (dépend du SERVER_PORT que vous avez set dans .env)
-- Documentation de l'api : http://localhost/:{ VOTRE_SERVER_PORT }/v3/api-docs (dépend du SERVER_PORT que vous avez set dans .env)
-- Interface Adminer pour consulter la DB : http://localhost/:{ VOTRE_SERVER_PORT }/ (dépend du SERVER_PORT que vous avez set dans .env)
+- Accès à l'api Swagger : http://localhost/: { VOTRE_SERVER_PORT } /swagger-ui.html (dépend du SERVER_PORT que vous avez set dans .env)
+- Documentation de l'api : http://localhost/: { VOTRE_SERVER_PORT } /v3/api-docs (dépend du SERVER_PORT que vous avez set dans .env)
+- Interface Adminer pour consulter la DB : http://localhost/: { VOTRE_SERVER_PORT } / (dépend du SERVER_PORT que vous avez set dans .env)
 
 # Accès en ligne
 
