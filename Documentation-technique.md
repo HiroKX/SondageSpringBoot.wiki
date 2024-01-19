@@ -2,12 +2,12 @@
 
 Pour ce projet, nous avons voulu améliorer la qualité de code et la maintenabilité. 
 Pour ce faire, certains packages sont disponibles sur internet, voici ceux que nous avons sélectionnés :
-* JUnit 5
-* Checkstyle
-* JaCoCo
-* PiTest
-* Swagger
-* SonarCloud
+* [JUnit 5](https://github.com/HiroKX/SondageSpringBoot/wiki/Documentation-technique#junit-5)
+* [Checkstyle](https://github.com/HiroKX/SondageSpringBoot/wiki/Documentation-technique#checkstyle)
+* [JaCoCo](https://github.com/HiroKX/SondageSpringBoot/wiki/Documentation-technique#jacoco)
+* [PiTest](https://github.com/HiroKX/SondageSpringBoot/wiki/Documentation-technique#pitest)
+* [Swagger](https://github.com/HiroKX/SondageSpringBoot/wiki/Documentation-technique#swagger)
+* [SonarCloud](https://github.com/HiroKX/SondageSpringBoot/wiki/Documentation-technique#sonarcloud)
 
 ### JUnit 5
 JUnit est un framework de test unitaire pour les projets Java. Il permet de créer et d'exécuter des tests automatisés pour vérifier le bon fonctionnement des différentes parties de notre code. Nous l'avons utilisé pour :
