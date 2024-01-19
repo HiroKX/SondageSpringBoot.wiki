@@ -37,10 +37,18 @@ Comme pour JaCoCo, il nous est possible de vérifier tout cela dans notre Intég
 * Créer des rapports visuels pour une meilleure compréhension de la couverture de mutation
 
 ### Swagger
+Swagger est un outil qui permet de documenter et de tester les API. Il offre une manière de décrire les points d'entrée d'une API, les opérations qu'ils supportent, les paramètres nécessaires et les réponses possibles. Nous l'avons utilisé pour :
+
+* Documenter clairement notre API, ce qui la rend facilement compréhensible pour les développeurs et les utilisateurs.
+* Générer automatiquement une interface web pour tester notre API.
+* Valider automatiquement les requêtes et les réponses de l'API.
 
 ### SonarCloud
 
+SonarCloud est une plateforme d'analyse de code qui vise à améliorer la qualité du code. Il offre des fonctionnalités de détection des erreurs, de mesure de la qualité, de suivi des problèmes de sécurité et de maintenabilité du code. Nous l'avons utilisé pour :
 
+* Identifier et signaler les problèmes vulnérabilités de sécurité et les violations des normes de codage.
+* Encourager les meilleures pratiques de développement en mettant en évidence les zones qui nécessitent une amélioration.
 
 # API REST
 Nous avons fait le choix d'utiliser Swagger afin de fournir à l'utilisateur une interface web affichant et décrivant notre API.
