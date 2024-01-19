@@ -9,7 +9,7 @@ Afin de pouvoir comprendre comment l'api fonctionne, voici le descriptif de chaq
 * La documentation de l'API REST est disponible via : https://sondage.ronde-lingons.fr/v3/api-docs
 * La documentation de l'API REST lisible est disponible via Swagger : https://sondage.ronde-lingons.fr/swagger-ui/index.html
 
-# Routes HTTP
+## Routes HTTP
 ### Sondage
 - **GET** /api/sondage/{id} - Obtenez un sondage
 - **PUT** /api/sondage/{id} - Mettez à jour un sondage
