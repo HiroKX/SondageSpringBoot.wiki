@@ -100,4 +100,5 @@ Au final, ces tests ont demandé un temps important de développement, peut-êtr
 
 
 # Code Coverage et qualité de tests
+
 Vous pouvez consulter cette partie [ici](https://github.com/HiroKX/SondageSpringBoot/wiki/Rapports-de-tests)
