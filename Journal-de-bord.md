@@ -17,7 +17,7 @@ Nous nous sommes en suite penché sur le code. C'est un code simple, daté et do
 Il n'y avait aucune documentation technique sur comment lancer le projet.
 En plus de ça, nous nous sommes rendu compte de certains problèmes sur l'api.
 
-Par mis les problèmes :  
+Parmi les problèmes :  
 * Mettre à jour un sondage.
 * Des méthodes GET qui retourne des listes vides au lieu d'indiqué que la ressource demandé n'existe pas.
 * Certaines méthode retourne des erreurs 500.
@@ -81,15 +81,18 @@ Coverage Jacoco (Vous pouvez cliquer) : [![Test Coverage](https://github.com/Hir
 # Tests
 ## Tests unitaires
 
-(à confirmer)
+C'était le type de tests dont nous avions le moins de mal à imaginer et à implémenter. Ce sont les premiers qui ont commencé à émerger dans le projet relativement simplement. C'est également le seul type de tests que nous avions déjà effectué sur des projets. Ces tests nous ont guidé tout le long du projet, notamment à l'amélioration de la qualité du code grâce aux Mutations de Pitest et au Coverage de Jacoco.
 
-Nous avons effectué des tests unitaires sur les services et les contrôleurs en mockant nos données. Nous avons donc utilisé JUnit afin d'effectuer ces tests et mockito pour le mocking des valeurs.
+Nous effectuons nos tests unitaires sur les services et les controllers. Nous ne testons pas la configuration car ses erreurs se verraient au niveau du build ni le main pour les mêmes raisons.
+Quant aux modèles et DTO, nous ne les testons pas car les méthodes sont appelées et donc testées directement depuis les services. Faire cela permet également lors du coverage de repérer les bouts de codes qui ne sont jamais atteints et donc, jamais utilisés.
 
 ## Tests d'implémentation
+
+Nous avons décidé, après concertation, de ne pas effectuer de tests d'implémentation. Dans un premier lieu, nous avons essayé d'en faire en mockant la base de donée grâce à MockMVC. La configuration fut compliquée et l'on s'est finalement rendus compte que ces tests allaient se confondre avec les tests E2E, qui effectuent la même chose en plus de tester les ajouts à la base de données et les codes de retour HTTP. Nous avons donc décidé de ne pas effectuer de tests d'implémentation pour ce projet.
+
 ## Tests E2E
 
-Nous avons assez rapidement séparé les tâches pour déployer tous les types de tests en même temps.
-Nous avons effectué quelques recherches pour savoir comment exécuter des tests E2E car nous n'en avions jamais fait jusque là, il nous a été compliqué dans un premier temps de comprendre comment les effectuer alors que nous n'avions pas d'interface
+Nous avons effectué quelques recherches pour savoir comment exécuter des tests E2E car nous n'en avions jamais fait jusque là, il nous a été compliqué dans un premier temps de comprendre comment les effectuer alors que nous n'avions pas d'interface graphique. Jusque là, les tests E2E ne représentaient que des tests de clics sur une interface graphique. Par la suite, nous avons compris qu'il fallait créer des scénarios qui permettaient d'exécuter le code qu'effectuerait ces tests de clics.
 
 # Code Coverage et qualité de tests
 Vous pouvez consulter cette partie [ici](https://github.com/HiroKX/SondageSpringBoot/wiki/Rapports-de-tests)
