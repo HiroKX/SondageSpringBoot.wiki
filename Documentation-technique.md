@@ -93,35 +93,35 @@ Afin de pouvoir comprendre comment l'api fonctionne, le descriptif des routes es
 
 # GitHub Actions
 
-* **UnitAndIntegration.yml:**
+### UnitAndIntegration.yml
 Cette pipeline GitHub est utilisée pour tester les rapports du projet à l'aide de Maven. 
 
 Elle inclut des étapes pour la construction du projet, la gestion de cache pour améliorer les performances, la configuration du JDK (Java Development Kit), l'exécution de tests unitaires, la génération d'un badge JaCoCo (pour la couverture de code), et l'exécution des tests de mutation. 
 
 Elle nous sert à chaque fois qu'il y a une pull request sur develop ou sur notre branche principale. Evitant ainsi de merge du code qui ne compile pas ou ne remplissant pas les conditions de test.
 
-* **Testing.yml:**
+### Testing.yml
 Cette pipeline GitHub est utilisée pour tester et déployer les rapports du projet à l'aide de Maven. 
 
 Elle inclut des étapes pour la construction du projet, la gestion de cache pour améliorer les performances, la configuration du JDK (Java Development Kit), l'exécution de tests unitaires, la génération d'un badge JaCoCo (pour la couverture de code), et l'exécution des tests de mutation. A la fin, elle execute un script permettant de déployer une GitHub pages qui déploie les rapports JaCoCo et PiTest.
 
 Elle nous sert à chaque fois qu'il y a un push sur develop ou sur notre branche principale. Evitant ainsi de push du code qui ne compile pas ou ne remplissant pas les conditions de test. Déployant donc les rapports JaCoCo et PiTest.
 
-* **E2E.yml:**
+### E2E.yml:
 Cette pipeline GitHub est utilisée pour lancer les tests End-To-End du projet à l'aide de Maven et de Docker.
 
 Elle inclut des étapes pour la construction de la base de donnée, la construction du projet avec Docker, la gestion de cache pour améliorer les performances, la configuration du JDK (Java Development Kit), l'exécution de tests End-To-End, la génération d'un badge JaCoCo (pour la couverture de code), et l'exécution des tests de mutation. A la fin, elle execute un script permettant de déployer une GitHub pages qui déploie les rapports JaCoCo et PiTest.
 
 Elle nous sert à chaque fois qu'il y a un push/pull request sur develop ou sur notre branche principale. Evitant ainsi de push/merge du code qui ne compile pas ou ne remplissant pas les conditions des test End-To-End.
 
-* **CD.yml:**
+### CD.yml:
 Cette pipeline GitHub est utilisée pour déployer notre projet sur un serveur à distance, le rendant ainsi accessible à tout le monde.
 
 Elle inclut des étapes pour la connexion au serveur à distance en ssh, la récupération du dépot distant et le déploiement grâce à Docker.
 
 Elle nous sert à chaque fois qu'une pull request sur develop ou sur notre branche principale est acceptée.
 
-* **Checkstyle.yml:**
+### Checkstyle.yml:
 Cette pipeline Github utilisée pour vérifier les erreurs sur notre projet. Ici, nous suivons les normes qui sont présentes [ici](https://checkstyle.org/google_style.html).
 
 Elle inclut des étapes pour la construction du projet et la vérification statiques des styles.
