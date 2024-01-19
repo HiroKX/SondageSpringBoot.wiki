@@ -1,6 +1,11 @@
 # Setup du projet
 
-Nous avons mis en place un docker qui sera instancié via le fichier ".env"
+Nous avons mis en place un docker déployant : 
+* Une base de donnée PostgreSQL
+* Une interface d'administration de la base de donnée Adminer
+* L'application dans un environnement Ubuntu qui sera build et lancée.
+
+Ce conteneur sera instancié via un fichier ".env"
 
 Afin de le déployer il faut :
 - Installer docker
@@ -36,7 +41,7 @@ Dans le fichier Dockerfile, il faut modifier la variable EXPOSE par le port voul
 
 Pour lancer les tests du projet, utilisez la commande : `mvn test`
 
-# Lancer le projet
+# Lancer le projet localement
 
 Pour lancer le projet il faut exécuter le fichier ``MySurveyApplication``
 
@@ -46,4 +51,6 @@ Pour lancer le projet il faut exécuter le fichier ``MySurveyApplication``
 
 # Accès en ligne
 
-Voici un lien pour y accéder : https://sondage.ronde-lingons.fr/swagger-ui.html
+Voici un lien pour y accéder : 
+* Swagger : https://sondage.ronde-lingons.fr/swagger-ui.html
+* Documentation : https://sondage.ronde-lingons.fr/v3/api-docs
