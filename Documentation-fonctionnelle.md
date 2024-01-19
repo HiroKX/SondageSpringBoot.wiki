@@ -40,8 +40,8 @@ Il est possible d'augmenter la sécurité de votre application lors du déploiem
 Pour cela, il vous suffit de retirer [ces lignes](https://github.com/HiroKX/SondageSpringBoot/blob/develop/docker-compose.yml#L25-L26) de votre docker-compose.ml.
 
 Pour déployer le conteneur : 
-1. Installez docker
-2. Créez un fichier .env dans le root du projet et éditez la configuration : 
+1. Installez docker.
+2. Créez un fichier .env dans le root du projet et éditez le fichier de configuration suivant : 
 ```bash
 SPRING_PROFILES_ACTIVE=local
 DB_USERNAME= # Ex : postgres
@@ -49,15 +49,15 @@ DB_PASSWORD= # Ex : admin
 DB_NAME= # Ex : MySurvey
 DB_URL="jdbc:postgresql://db:5432"
 SERVER_PORT= # Ex : 8090
-ADMINER_PORTS= # Ex : 8081 Optionnel si vous ne souhaitez pas que votre interface adminer soit accessible de l'exterieur.
-DB_PORTS= # Ex : 5432 Optionnel si vous ne souhaitez pas que votre database soit accessible de l'exterieur.
+ADMINER_PORTS= # Ex : 8081 Optionnel si vous ne souhaitez pas que votre interface Adminer soit accessible de l'extérieur.
+DB_PORTS= # Ex : 5432 Optionnel si vous ne souhaitez pas que votre base de données soit accessible de l'extérieur.
 ```
-> - DB_USERNAME : le login avec lequel vous accèderez à la base
->  - DB_PASSWORD : le mot de passe avec lequel vous accèderez à la base
-> - DB_NAME : le nom de la base
-> - ADMINER_PORTS : le port d'entrée de la base adminer
-> - DB_PORTS : le port d'entrée de la base PostgreSQL
-> - SERVER_PORT : le port d'entrée du serveur
+> - DB_USERNAME : Le login avec lequel vous accèderez à la base.
+>  - DB_PASSWORD : Le mot de passe avec lequel vous accèderez à la base.
+> - DB_NAME : Le nom de la base.
+> - ADMINER_PORTS : Le port d'entrée de l'interface Adminer.
+> - DB_PORTS : Le port d'entrée de la base PostGreSQL.
+> - SERVER_PORT : Le port d'entrée du serveur.
 
 3. Il vous faut également modifier la variable d'environnement **EXPOSE** (Ligne 21) dans le fichier Dockerfile en y affectant votre SERVER_PORT ;
 
