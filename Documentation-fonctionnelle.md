@@ -2,10 +2,14 @@
 
 ## Local
 ### Prérequis 
-* Base de données
+* **Base de données**
+
+
 Nous vous conseillons d'utiliser une base de données [PostGreSQL](https://www.postgresql.org/)
 
-* Java 19
+* **Java 19**
+
+
 Téléchargeable [ici](https://www.oracle.com/java/technologies/javase/jdk19-archive-downloads.html)
 
 ### Installation 
