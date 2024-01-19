@@ -62,9 +62,9 @@ DB_PORTS : le port d'entrée de la base PostgreSQL
 
 SERVER_PORT : le port d'entrée du serveur
 
-Il vous faut également, dans le fichier Dockerfile, modifier la variable d'environnement **EXPOSE** (Ligne 21) en y affectant votre SERVER_PORT.
+3. Il vous faut également, dans le fichier Dockerfile, modifier la variable d'environnement **EXPOSE** (Ligne 21) en y affectant votre SERVER_PORT.
 
-3. Ouvrez un **CMD** dans le root du projet et exécutez la commande suivante :
+4. Ouvrez un **CMD** dans le root du projet et exécutez la commande suivante :
 ``` docker-compose up --build```
 
 Dans le fichier Dockerfile, il faut modifier la variable EXPOSE par le port voulu pour l'exécution de l'application.
