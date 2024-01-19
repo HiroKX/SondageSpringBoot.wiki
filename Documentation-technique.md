@@ -33,8 +33,8 @@ Afin de pouvoir comprendre comment l'api fonctionne, le descriptif des routes es
 ### Dates
 - **GET** /api/sondage/{id}/dates - Obtenez les dates disponibles d'un sondage
 - **POST** /api/sondage/{id}/dates - Créez une date pour un sondage
-- **GET** /api/sondage/{id}/maybe - Obtenez les meilleures dates pour un sondage
-- **GET** /api/sondage/{id}/best - Obtenez les meilleures dates pour un sondage
+- **GET** /api/sondage/{id}/maybe - Obtenez les possibles meilleures dates pour un sondage en fonction des disponibilités
+- **GET** /api/sondage/{id}/best - Obtenez les meilleures dates pour un sondage en fonction des disponibilités
 - **DELETE** /api/date/{id} - Supprimez une date
 
 ### Participation
