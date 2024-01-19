@@ -62,7 +62,7 @@ DB_PORTS= # Ex : 5432 Optionnel si vous ne souhaitez pas que votre base de donn�
 3. Il vous faut également modifier la variable d'environnement **EXPOSE** (Ligne 21) dans le fichier Dockerfile en y affectant votre **SERVER_PORT**.
 
 4. Ouvrez un **CMD** dans le root du projet et exécutez la commande suivante :
-``` docker-compose up --build```.
+```docker-compose up --build```.
 
 
 # Tests du projet
