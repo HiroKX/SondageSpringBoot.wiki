@@ -1,5 +1,31 @@
 # Dépendances et packages
 
+Pour ce projet, nous avons voulu améliorer la qualité de code et la maintenabilité. 
+Pour ce faire, certains packages sont disponibles sur internet, voici ceux que nous avons sélectionnés :
+* JUnit 5
+* JaCoCo
+* PiTest
+* Swagger
+* SonarCloud
+
+## JaCoCo
+Il s'agit d'un outil de couverture de code pour Java, il est utilisé pour mesurer la quantité de code qui a été exécutée lors de l'exécution de tests automatisés. Cela nous permet de trouver et d'éliminer les morceaux de code qui n'ont pas été testés.
+Dans notre cas, nous l'avons utilisé pour : 
+* Evaluation de la qualité des tests
+* Détection des zones non testées
+* Intégration continue
+Il s'agit d'une partie nous permettant de vérifier cette couverture avant chaque pull request ou push sur notre branche de développement et principale.
+* Rapports
+Il permet également de créer des rapports visible sous la forme d'un site html, permettant d'avoir un visuel sur ce qui va et ne va pas.
+
+## PiTest
+
+## Swagger
+
+## SonarCloud
+
+
+
 # API REST
 Nous avons fait le choix d'utiliser Swagger afin de fournir à l'utilisateur une interface web affichant et décrivant notre API.
 
