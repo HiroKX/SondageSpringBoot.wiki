@@ -101,4 +101,6 @@ Au final, ces tests ont demandé un temps important de développement, peut-êtr
 
 # Code Coverage et qualité de tests
 
+le code coverage et les mutations de tests est un excellent outil pour améliorer la qualité du code ainsi que pour tester les cas non prévus par notre application. Par contre, ce n'est pas un outil 100% fiable dans la mesure où les outils sont capables de générer des faux positifs. Et le fait qu'on ait pas 100% de coverage peut également nous aider dans la mesure où cela peut nous indiquer que du code est inutilisé. C'est un pourcentage qui s'analyse en profondeur et qu'il ne faut pas essayer de pousser à 100% par tous les moyens. Il est simple d'améliorer son score et passer à 100% de coverage si l'on effectue des evergreen tests.
+
 Vous pouvez consulter cette partie [ici](https://github.com/HiroKX/SondageSpringBoot/wiki/Rapports-de-tests)
